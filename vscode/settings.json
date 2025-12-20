@@ -1,0 +1,10 @@
+{
+    "workbench.colorTheme": "Ayu Mirage Bordered",
+    "svelte.enable-ts-plugin": true,
+    "tailwindCSS.experimental.classRegex": [
+        "class: \"(.*)\""
+    ],
+    "tailwindCSS.includeLanguages": {
+        "rust": "html"
+    },
+}
