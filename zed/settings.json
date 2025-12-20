@@ -11,10 +11,28 @@
   "buffer_font_size": 16,
   "theme": {
     "mode": "system",
-    "light": "One Light",
+    "light": "Ayu Mirage",
     "dark": "One Dark"
   },
-  "vim_mode": true,
   "base_keymap": "VSCode",
-  "relative_line_numbers": true
+  "load_direnv": "shell_hook",
+  "vim_mode": true,
+  "relative_line_numbers": "enabled",
+  "lsp": {
+    "snippet-completion-server": {
+      "settings": {
+        "feature_paths": true
+      }
+    },
+    "nil": {
+      "initialization_options": {
+        "formatting": {
+          "command": ["nixfmt"]
+        }
+      }
+    }
+  },
+  "auto_install_extensions": {
+    "html": false
+  }
 }
