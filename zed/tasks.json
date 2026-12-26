@@ -63,6 +63,12 @@
     "tags": ["git-command"],
   },
   {
+    "label": "Merge into current branch",
+    "command": "git",
+    "args": ["merge", "$ZED_GIT_REF"],
+    "tags": ["git-command"],
+  },
+  {
     "label": "Apply stash to branch",
     "command": "git switch \"$ZED_GIT_REF\" && git stash apply",
     "tags": ["git-command"],
